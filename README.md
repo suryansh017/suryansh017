@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @suryansh017
-- 👀 I’m interested in learning
-- 🌱 I’m currently learning to learn
+
+- 👀 I’m interested in everything 
+- 🌱 I’m currently larping 
 - 💞️ I’m looking to collaborate on nothing
 - 📫 How to reach me email
 
